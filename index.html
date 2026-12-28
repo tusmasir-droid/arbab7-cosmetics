@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="أرباب كوزمتك — عالم الجمال بين يديك. منتجات عناية وجمال سودانية وشرقية وعالمية، مع توصيل إلى جميع الولايات وأنحاء العالم.">
+  <meta name="theme-color" content="#24131d">
+  <title>أرباب كوزمتك | عالم الجمال بين يديك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <a class="topbar-link" href="tel:0907083344"><span aria-hidden="true">☎</span> <bdi>0907083344</bdi></a>
+      <span class="topbar-note">توصيل إلى جميع الولايات وكافة أنحاء العالم</span>
+      <a class="topbar-link" href="https://chat.whatsapp.com/JS6qJ4PNDDvJw5fW5X2i1j" target="_blank" rel="noopener">انضمي لقروب الواتساب الخاص بنا</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="أرباب كوزمتك — الرئيسية">
+        <span class="brand-mark" aria-hidden="true">أ</span>
+        <span class="brand-text"><strong>أرباب كوزمتك</strong><small>ARB​AB COSMETICS</small></span>
+      </a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#products">المنتجات</a>
+        <a href="#collections">المجموعات</a>
+        <a href="#community">مجتمعنا</a>
+        <a href="#contact">تواصلي معنا</a>
+      </nav>
+      <button class="cart-button" id="openCart" type="button" aria-haspopup="dialog">
+        <span aria-hidden="true">👜</span><span>السلة</span><strong id="cartCount">0</strong>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> عالم الجمال بين يديك <span></span></p>
+          <h1>تميّزي بأرقى<br><em>منتجات العناية والجمال</em></h1>
+          <p class="hero-lead">يسعدنا تلبية طلباتكم وتوصيلها بكل حب إلى جميع الولايات وكافة أنحاء العالم.</p>
+          <form class="search-box" id="searchForm" role="search">
+            <label class="sr-only" for="searchInput">ابحثي عن منتج</label>
+            <input id="searchInput" type="search" placeholder="ابحثي عن الكريم أو المنتج المطلوب هنا..." autocomplete="off">
+            <button type="submit">بحث</button>
+          </form>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#products">اكتشفي المنتجات</a>
+            <a class="button button-ghost" href="https://chat.whatsapp.com/JS6qJ4PNDDvJw5fW5X2i1j" target="_blank" rel="noopener">انضمي إلى مجتمعنا</a>
+          </div>
+          <ul class="hero-points" aria-label="مزايا أرباب كوزمتك">
+            <li>منتجات سودانية أصيلة</li>
+            <li>مختارات شرقية فاخرة</li>
+            <li>ماركات عالمية موثوقة</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="arch">
+            <div class="arch-ring"></div>
+            <div class="bottle bottle-tall"><span>ARB​AB</span></div>
+            <div class="bottle bottle-round"><span>✦</span></div>
+            <div class="jar"><span>أرباب</span></div>
+            <div class="leaf leaf-one"></div>
+            <div class="leaf leaf-two"></div>
+            <div class="spark spark-one">✦</div>
+            <div class="spark spark-two">✦</div>
+            <div class="spark spark-three">✦</div>
+          </div>
+          <div class="hero-card">
+            <span>عناية تليق بكِ</span>
+            <strong>جمالٌ أصيل… بلمسة عصرية</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collections" id="collections">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark"><span></span> ثلاث عوالم من الجمال <span></span></p>
+          <h2>مجموعات مختارة بعناية</h2>
+          <p>من عبق السودان إلى أسرار الشرق وأحدث الماركات العالمية.</p>
+        </div>
+        <div class="collection-grid">
+          <button class="collection-card sudanese" type="button" data-filter-link="sudanese">
+            <span class="collection-number">01</span>
+            <h3>المنتجات السودانية الأصيلة</h3>
+            <p>دلكة وخمرة وطقوس جمال تحمل روح السودان وعبقه.</p>
+            <span class="collection-link">تسوقي المجموعة ←</span>
+          </button>
+          <button class="collection-card eastern" type="button" data-filter-link="eastern">
+            <span class="collection-number">02</span>
+            <h3>المنتجات الشرقية</h3>
+            <p>زيوت عطرية وخلطات طبيعية لنضارة متكاملة.</p>
+            <span class="collection-link">تسوقي المجموعة ←</span>
+          </button>
+          <button class="collection-card western" type="button" data-filter-link="western">
+            <span class="collection-number">03</span>
+            <h3>المنتجات الغربية والعالمية</h3>
+            <p>عناية حديثة من ماركات عالمية معروفة.</p>
+            <span class="collection-link">تسوقي المجموعة ←</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark"><span></span> قوائم المنتجات <span></span></p>
+          <h2>اختاري ما يليق بجمالك</h2>
+          <p>تصفحي المجموعة، أضيفي ما يعجبك إلى السلة، ثم أكملي طلبك معنا.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="تصنيفات المنتجات">
+          <button class="filter active" type="button" data-filter="all">كل المنتجات</button>
+          <button class="filter" type="button" data-filter="sudanese">المنتجات السودانية الأصيلة</button>
+          <button class="filter" type="button" data-filter="eastern">المنتجات الشرقية</button>
+          <button class="filter" data-filter="western" type="button">المنتجات الغربية والعالمية</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>لم نجد منتجًا مطابقًا لبحثك. جرّبي كلمة أخرى أو تصفحي كل المنتجات.</p>
+      </div>
+    </section>
+
+    <section class="community" id="community">
+      <div class="container community-inner">
+        <div>
+          <p class="eyebrow"><span></span> مجتمع أرباب <span></span></p>
+          <h2>انضمي إلى مجتمعنا النابض بالجمال</h2>
+          <p>تابعي خطوط الموضة، والعروض الحصرية، والخلطات المجربة في قروب الواتساب الخاص بنا.</p>
+        </div>
+        <a class="button button-light" href="https://chat.whatsapp.com/JS6qJ4PNDDvJw5fW5X2i1j" target="_blank" rel="noopener">اضغطي هنا للانضمام الفوري</a>
+      </div>
+    </section>
+
+    <section class="promise">
+      <div class="container promise-grid">
+        <article><span aria-hidden="true">✦</span><h3>اختيار بعناية</h3><p>منتجات مختارة لتناسب روتين العناية اليومي والمناسبات الخاصة.</p></article>
+        <article><span aria-hidden="true">◎</span><h3>توصيل واسع</h3><p>نلبي طلباتكم ونوصلها بكل حب إلى جميع الولايات وأنحاء العالم.</p></article>
+        <article><span aria-hidden="true">♡</span><h3>مجتمع يشاركك الجمال</h3><p>عروض وخلطات مجربة ومتابعة مستمرة عبر قروب الواتساب.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">أ</span><span class="brand-text"><strong>أرباب كوزمتك</strong><small>عالم الجمال بين يديك</small></span></a>
+        <p>منتجات عناية وجمال سودانية وشرقية وعالمية، مختارة بحب لتصل إليك أينما كنتِ.</p>
+      </div>
+      <div>
+        <h3>تواصلي معنا</h3>
+        <a href="tel:0907083344"><bdi>0907083344</bdi></a>
+        <a href="https://www.google.com/maps" target="_blank" rel="noopener">موقعنا على الخريطة</a>
+        <a href="https://chat.whatsapp.com/JS6qJ4PNDDvJw5fW5X2i1j" target="_blank" rel="noopener">قروب الواتساب</a>
+      </div>
+      <div>
+        <h3>تصفحي</h3>
+        <a href="#products">كل المنتجات</a>
+        <a href="#collections">المجموعات</a>
+        <a href="#community">مجتمعنا</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> أرباب كوزمتك — جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://chat.whatsapp.com/JS6qJ4PNDDvJw5fW5X2i1j" target="_blank" rel="noopener" aria-label="انضمي إلى قروب الواتساب">◉</a>
+
+  <div class="cart-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="cart-head">
+      <div><p>طلبك</p><h2 id="cartTitle">سلة التسوق</h2></div>
+      <button id="closeCart" type="button" aria-label="إغلاق السلة">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <p class="cart-empty" id="cartEmpty">سلتك فارغة حاليًا. أضيفي منتجًا يعجبك من القائمة.</p>
+    <div class="cart-foot">
+      <p>لإتمام الطلب أو الاستفسار عن الأسعار والتوفر، تواصلي معنا مباشرة.</p>
+      <a class="button button-gold full" href="tel:0907083344">اتصلي بنا: <bdi>0907083344</bdi></a>
+      <a class="button button-outline full" href="https://chat.whatsapp.com/JS6qJ4PNDDvJw5fW5X2i1j" target="_blank" rel="noopener">انضمي لقروب الواتساب</a>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
